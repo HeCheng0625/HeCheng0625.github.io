@@ -1,0 +1,18 @@
+---
+---
+<div class="dated cv-paper" id="cv-{{ entry.key }}">
+  <span class="date">{{ entry.abbr | replace: " · Oral", "" }} {{ entry.year }}</span>
+  <div>
+    <h3><a href="{% if entry.html %}{{ entry.html }}{% elsif entry.doi %}https://doi.org/{{ entry.doi }}{% else %}https://arxiv.org/abs/{{ entry.arxiv }}{% endif %}">{{ entry.title }}</a></h3>
+    {% if entry.cv == 'lead' %}
+      {% assign count = entry.equal | default: 1 | plus: 0 %}
+      {% assign authors = entry.author_array | slice: 0, count %}
+      {% if entry.key == 'intp' %}{% assign authors = authors | reverse %}{% endif %}
+      <p class="authors">
+        {%- for a in authors -%}
+          {% if a.first == 'Yuancheng' and a.last == 'Wang' %}<strong>Yuancheng Wang</strong>{% else %}{{ a.first }} {{ a.last }}{% endif %}{% if entry.equal %}<sup>*</sup>{% endif %}, {% endfor %}et al.
+      </p>
+    {% endif %}
+    {% if entry.distinction %}<a class="distinction" href="{{ entry.sourceurl }}">{{ entry.distinction }}</a>{% endif %}
+  </div>
+</div>

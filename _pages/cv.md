@@ -12,12 +12,8 @@ permalink: /cv/
 </div>
 
 <section class="cv">
-  <h2>Experience</h2>
-  {% include jobs.liquid offset=0 %}
-</section>
-<section class="cv">
-  <div class="section-head"><h2>Research</h2><a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a></div>
-  {% include projects-list.liquid %}
+  <h2>Professional Experience</h2>
+  {% include jobs.liquid offset=0 limit=1 %}
 </section>
 <section class="cv">
   <h2>Education</h2>
@@ -31,6 +27,22 @@ permalink: /cv/
       </div>
     </article>
   {% endfor %}
+</section>
+<section class="cv">
+  <h2>Research Internships</h2>
+  {% include jobs.liquid offset=1 %}
+</section>
+<section class="cv">
+  <h2>Research and Open Source</h2>
+  {% include projects-list.liquid %}
+</section>
+<section class="cv">
+  <div class="section-head"><h2>Selected Publications</h2><a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+  <h3>First and co-first author publications</h3>
+  <p class="small">* Equal contribution</p>
+  {% bibliography --template cv-paper --group_by none --query @*[cv=lead]* %}
+  <h3>Selected collaborations</h3>
+  {% bibliography --template cv-paper --group_by none --query @*[cv=collaboration]* %}
 </section>
 <section class="cv">
   <h2>Honours</h2>

@@ -1,4 +1,4 @@
-{% for job in site.data.resume.work offset:include.offset %}
+{% for job in site.data.resume.work offset:include.offset limit:include.limit %}
   <article class="dated">
     {% if job.startDate %}
       <span class="date">{{ job.startDate | append: '-01' | date: '%b %Y' }} – {{ job.endDate | append: '-01' | date: '%b %Y' }}</span>

@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Yuancheng Wang",
-    "label": "Researcher at ByteDance Seed",
+    "label": "Research Scientist at ByteDance Seed",
     "email": "yuanchengwang@link.cuhk.edu.cn",
     "url": "https://hecheng0625.github.io/",
-    "summary": "Researcher at ByteDance Seed working on multimodal pre-training, video representations and code generation.",
+    "summary": "Research Scientist at ByteDance Seed working on multimodal pre-training, video representations and code generation.",
     "profiles": [
       {
         "network": "Google Scholar",
@@ -20,11 +20,11 @@
   "work": [
     {
       "name": "ByteDance Seed",
-      "position": "Researcher",
+      "position": "Research Scientist, LLM Pre-training",
       "url": "https://seed.bytedance.com/en/",
       "highlights": [
-        "Design visual representations for multimodal language models, focusing on visual token compression and high-frame-rate video input.",
-        "Study how vision-language models generate code from video demonstrations."
+        "Design visual token compression methods for multimodal LLMs to process video at arbitrary frame rates while preserving fine-grained motion in high-frame-rate footage.",
+        "Develop Video2Code capabilities in vision-language models to infer program logic from video demonstrations and generate executable code that reproduces the observed behavior."
       ]
     },
     {
@@ -43,7 +43,7 @@
       "startDate": "2024-04",
       "endDate": "2024-09",
       "highlights": [
-        "Co-developed SD-Eval, a benchmark of 7,303 utterances from eight datasets that tests how dialogue models respond to emotion, accent, age and background sounds."
+        "Co-developed SD-Eval, a benchmark for evaluating how spoken dialogue models interpret and respond to nonverbal cues."
       ]
     },
     {

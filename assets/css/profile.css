@@ -68,3 +68,7 @@ h2.bibliography { font-size: 1.55rem; padding-bottom: .3rem; border-bottom: 1px 
   footer.fixed-bottom { position: static; margin-top: 2rem; }
   body { padding-bottom: 0; }
 }
+.cv-paper { padding: .6rem 0; }
+.cv .bibliography + h3 { margin-top: 1.25rem; }
+.cv .distinction { color: #b51d2a; font-size: .92rem; font-weight: 400; }
+html[data-theme="dark"] .cv .distinction { color: #ff9097; }
