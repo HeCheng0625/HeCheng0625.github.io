@@ -6,9 +6,14 @@
       <span class="date">Current</span>
     {% endif %}
     <div>
-      <h3>{{ job.name }}</h3>
-      <p class="job">{{ job.position }}</p>
-      {% for line in job.highlights %}<p>{{ line }}</p>{% endfor %}
+      {% if include.brief and job.summary %}
+        <h3>{{ job.name }} <span class="role">{{ job.position }}</span></h3>
+        {{ job.summary | markdownify }}
+      {% else %}
+        <h3>{{ job.name }}</h3>
+        <p class="job">{{ job.position }}</p>
+        {% for line in job.highlights %}<p>{{ line }}</p>{% endfor %}
+      {% endif %}
     </div>
   </article>
 {% endfor %}

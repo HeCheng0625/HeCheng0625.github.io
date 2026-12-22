@@ -1,5 +1,5 @@
 <div class="paper-links">
-  <a href="https://arxiv.org/abs/{{ entry.arxiv }}">{% if entry.key == 'emilianv' %}NVSpeech preprint{% else %}Paper{% endif %}</a>
+  {% if entry.arxiv %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}">{% if entry.key == 'emilianv' %}NVSpeech preprint{% else %}Paper{% endif %}</a>{% endif %}
   {% if entry.demo %}<a href="{{ entry.demo }}">Demo</a>{% endif %}
   {% if entry.code %}<a href="{{ entry.code }}">{% if entry.code contains 'huggingface.co' %}FACodec{% else %}Code{% endif %}</a>{% endif %}
   {% if entry.huggingface %}<a href="{{ entry.huggingface }}">{% if entry.huggingface contains 'datasets/' %}Dataset{% else %}Hugging Face{% endif %}</a>{% endif %}

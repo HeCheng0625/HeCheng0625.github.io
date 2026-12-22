@@ -1,4 +1,8 @@
 {% assign updates = site.news | sort: 'date' | reverse %}
+{% if include.featured %}{% assign updates = updates | where: 'featured', true %}{% endif %}
 {% for item in updates limit:include.limit %}
-  <div class="dated"><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time><div>{{ item.content }}</div></div>
+  <div class="dated">
+    <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
+    <div>{{ item.content }}</div>
+  </div>
 {% endfor %}

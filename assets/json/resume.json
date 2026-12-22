@@ -4,7 +4,7 @@
     "label": "Research Scientist at ByteDance Seed",
     "email": "yuanchengwang@link.cuhk.edu.cn",
     "url": "https://hecheng0625.github.io/",
-    "summary": "Research Scientist at ByteDance Seed working on multimodal pre-training, video representations and code generation.",
+    "summary": "Research Scientist at ByteDance Seed working on LLM pre-training, visual representations for video and Video2Code.",
     "profiles": [
       {
         "network": "Google Scholar",
@@ -35,7 +35,8 @@
       "highlights": [
         "Led the development of SiTok, a speech tokenizer that combines semantic supervision with a diffusion decoder. Scaled the model to 1.6B parameters and trained it on 2 million hours of speech.",
         "Evaluated speech understanding, reconstruction and generation at 12.5 tokens per second (200 bits/s)."
-      ]
+      ],
+      "summary": "Led the development of [SiTok](https://sitok-demo.github.io/), a speech tokenizer trained on two million hours of speech."
     },
     {
       "name": "ByteDance",
@@ -44,7 +45,8 @@
       "endDate": "2024-09",
       "highlights": [
         "Co-developed SD-Eval, a benchmark for evaluating how spoken dialogue models interpret and respond to nonverbal cues."
-      ]
+      ],
+      "summary": "Co-developed [SD-Eval](https://arxiv.org/abs/2406.13340) to evaluate how spoken dialogue models respond to nonverbal cues."
     },
     {
       "name": "Microsoft Research Asia",
@@ -54,7 +56,8 @@
       "highlights": [
         "Co-developed NaturalSpeech 3 and released FACodec, a codec that separates speech content, prosody, timbre and acoustic detail for zero-shot synthesis.",
         "Built AUDIT, a latent diffusion model that edits audio in response to written instructions."
-      ]
+      ],
+      "summary": "Co-developed [NaturalSpeech 3](https://speechresearch.github.io/naturalspeech3/) for speech synthesis and built [AUDIT](https://audit-demo.github.io/) for text-guided audio editing."
     }
   ],
   "education": [
