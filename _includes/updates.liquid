@@ -1,0 +1,4 @@
+{% assign updates = site.news | sort: 'date' | reverse %}
+{% for item in updates limit:include.limit %}
+  <div class="dated"><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time><div>{{ item.content }}</div></div>
+{% endfor %}

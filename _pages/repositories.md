@@ -1,17 +1,10 @@
 ---
-layout: page
-permalink: /repositories/
-title: repositories
-description:
-# description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+layout: profile
+title: open source
 nav: true
-nav_order: 6
+nav_order: 4
+permalink: /repositories/
 ---
 
-<!-- # Github Repositories -->
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-</div>
+<div class="page-head"><h1>Open source</h1><a class="more" href="https://github.com/HeCheng0625">GitHub</a></div>
+{% include projects-list.liquid %}

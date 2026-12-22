@@ -1,0 +1,15 @@
+---
+---
+<article class="paper" id="{{ entry.key }}" data-year="{{ entry.year }}" data-name="{{ entry.key }}{% if entry.key == 'emilianv' %} NVSpeech{% endif %}">
+  <div class="venue">{{ entry.abbr | replace: " · Oral", "" }} {{ entry.year }}{% if entry.abbr contains "Oral" %} Oral{% endif %}</div>
+  <div>
+    <h3><a href="{% if entry.doi %}https://doi.org/{{ entry.doi }}{% elsif entry.html %}{{ entry.html }}{% else %}https://arxiv.org/abs/{{ entry.arxiv }}{% endif %}">{{ entry.title }}</a></h3>
+    <p class="authors">
+      {%- assign count = entry.equal | default: 0 | plus: 0 -%}
+      {%- for a in entry.author_array -%}
+        {% if a.first == 'Yuancheng' and a.last == 'Wang' %}<strong>Yuancheng Wang</strong>{% else %}{{ a.first }} {{ a.last }}{% endif %}{% if forloop.index <= count %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}
+      {%- endfor -%}
+    </p>
+    {% include paper-links.liquid full=true %}
+  </div>
+</article>

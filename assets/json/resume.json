@@ -1,217 +1,129 @@
 {
   "basics": {
     "name": "Yuancheng Wang",
-    "label": "Ph.D. Student at CUHK(SZ)",
-    "image": "",
+    "label": "Researcher at ByteDance Seed",
     "email": "yuanchengwang@link.cuhk.edu.cn",
-    "phone": "(+86) 189-5643-5965",
-    "url": "https://HeCheng0625.github.io/",
-    "summary": "A third-year Ph.D. student at CUHK(SZ), interested in speech/audio generation & representation, large language models, and generative AI",
-    "location": {
-      "city": "Shenzhen",
-      "countryCode": "CN",
-      "region": "Guangdong"
-    }
-    // "profiles": [
-    //   {
-    //     "network": "Twitter",
-    //     "username": "AlbertEinstein",
-    //     "url": "https://twitter.com/AlbertEinstein"
-    //   }
-    // ]
+    "url": "https://hecheng0625.github.io/",
+    "summary": "Researcher at ByteDance Seed working on multimodal pre-training, video representations and code generation.",
+    "profiles": [
+      {
+        "network": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=60uamz4AAAAJ&hl=en"
+      },
+      {
+        "network": "GitHub",
+        "username": "HeCheng0625",
+        "url": "https://github.com/HeCheng0625"
+      }
+    ]
   },
-  // "work": [
-  //   {
-  //     "name": "Microsoft Research Asia",
-  //     "position": "Research Intern",
-  //     "location": "Beijing, China",
-  //     "startDate": "2022-12-01",
-  //     "endDate": "2023-06-01",
-  //     "summary": "Developed an audio editing model with latent diffusion, and a large-scale speech synthesis model.",
-  //     "highlights": ["Audio Generation & Editing", "Speech Synthesis"]
-  //   },
-  //   {
-  //     "name": "ByteDance",
-  //     "position": "Research Intern",
-  //     "location": "Shenzhen, China",
-  //     "startDate": "2024-05-01",
-  //     "endDate": "",
-  //     "highlights": ["Speech Understanding"]
-  //   }
-  // ],
-  "internship": [
+  "work": [
     {
-      "name": "Microsoft Research Asia",
-      "position": "Research Intern",
-      "location": "Beijing, China",
-      "startDate": "2022-12-01",
-      "endDate": "2023-06-01",
-      "summary": "Developed on audio generation & editing and larger scale text-to-speech synthesis.",
-      "highlights": ["Audio Generation & Editing", "Speech Synthesis"]
-    },
-    {
-      "name": "ByteDance",
-      "position": "Research Intern",
-      "location": "Shenzhen, China",
-      "startDate": "2024-05-01",
-      "endDate": "2025-04-30",
-      "summary": "Built a benchmark dataset for spoken dialogue understanding, our work SD-Eval was Accepted to NeurIPS 2024.",
-      "highlights": ["Speech Understanding"]
+      "name": "ByteDance Seed",
+      "position": "Researcher",
+      "url": "https://seed.bytedance.com/en/",
+      "highlights": [
+        "Design visual representations for multimodal language models, focusing on visual token compression and high-frame-rate video input.",
+        "Study how vision-language models generate code from video demonstrations."
+      ]
     },
     {
       "name": "Meta Superintelligence Labs",
       "position": "Research Scientist Intern",
-      "location": "Shenzhen, China",
-      "startDate": "2025-05-01",
-      "endDate": "2025-09-30",
-      "summary": "Enhancing the speech capabilities of Llama models.",
-      "highlights": ["Speech LLM, Speech Tokenizer"]
-    }
-  ],
-  "volunteer": [
+      "startDate": "2025-05",
+      "endDate": "2025-09",
+      "highlights": [
+        "Led the development of SiTok, a speech tokenizer that combines semantic supervision with a diffusion decoder. Scaled the model to 1.6B parameters and trained it on 2 million hours of speech.",
+        "Evaluated speech understanding, reconstruction and generation at 12.5 tokens per second (200 bits/s)."
+      ]
+    },
     {
-      "organization": "IEEE Spoken Language Technology Workshop 2024",
-      "location": "Macau, China",
-      "position": "Student Volunteer",
-      "startDate": "2024-12-01",
-      "endDate": "2024-12-10"
-      // "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      // "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "name": "ByteDance",
+      "position": "Research Intern",
+      "startDate": "2024-04",
+      "endDate": "2024-09",
+      "highlights": [
+        "Co-developed SD-Eval, a benchmark of 7,303 utterances from eight datasets that tests how dialogue models respond to emotion, accent, age and background sounds."
+      ]
+    },
+    {
+      "name": "Microsoft Research Asia",
+      "position": "Research Intern",
+      "startDate": "2022-11",
+      "endDate": "2023-07",
+      "highlights": [
+        "Co-developed NaturalSpeech 3 and released FACodec, a codec that separates speech content, prosody, timbre and acoustic detail for zero-shot synthesis.",
+        "Built AUDIT, a latent diffusion model that edits audio in response to written instructions."
+      ]
     }
   ],
   "education": [
     {
       "institution": "The Chinese University of Hong Kong, Shenzhen",
-      "location": "Shenzhen, China",
-      // "url": "https://www.cuhk.edu.cn/",
-      "area": "Computer Science, Artificial Intelligence, Speech",
       "studyType": "PhD",
-      "startDate": "2023-09-01",
-      "endDate": ""
-      // "score": "10",
-      // "courses": ["Computer Science"]
+      "area": "Computer Science",
+      "startDate": "2023-09",
+      "endDate": "2026",
+      "advisor": "Zhizheng Wu",
+      "thesis": "Representation Learning and Generative Modeling for Unified Speech Generation"
     },
     {
       "institution": "The Chinese University of Hong Kong, Shenzhen",
-      "location": "Shenzhen, China",
-      // "url": "https://www.cuhk.edu.cn/",
-      "area": "Computer Science",
-      "studyType": "B.S.",
-      "startDate": "2019-09-01",
-      "endDate": "2023-06-01"
-      // "score": "10",
-      // "courses": ["Computer Science"]
-    },
-    // 2015.09 - 2019.06, Hefei No.1 High School, Hefei, Anhui
+      "studyType": "BSc",
+      "area": "Computer Science and Technology",
+      "startDate": "2019-09",
+      "endDate": "2023-05"
+    }
+  ],
+  "projects": [
     {
-      "institution": "Hefei No.1 High School",
-      "location": "Hefei, Anhui, China",
-      // "area": "High School",
-      "studyType": "High School",
-      "startDate": "2016-09-01",
-      "endDate": "2019-06-01"
+      "name": "Amphion",
+      "url": "https://github.com/open-mmlab/Amphion",
+      "description": "Co-founded and maintained an open-source toolkit for audio, music and speech generation. Released FACodec, MaskGCT and Metis through the project."
+    },
+    {
+      "name": "MaskGCT",
+      "url": "https://maskgct.github.io/",
+      "description": "Developed a two-stage model that predicts semantic tokens from text, then acoustic tokens from semantics. Trained on 100,000 hours of speech without phoneme duration labels."
+    },
+    {
+      "name": "Metis",
+      "url": "https://metis-demo.github.io/",
+      "description": "Pre-trained a masked generative model on 300,000 hours of unlabeled speech and adapted it to five tasks, including voice conversion, speech enhancement and lip-to-speech synthesis."
+    },
+    {
+      "name": "TaDiCodec",
+      "url": "https://tadicodec.github.io/",
+      "description": "Used text to guide a diffusion decoder that reconstructs 24 kHz speech from a single codebook at 6.25 tokens per second."
+    },
+    {
+      "name": "INTP",
+      "url": "https://intalign.github.io/",
+      "description": "Built a dataset of about 250,000 preference pairs and adapted direct preference optimization to improve speech intelligibility in challenging cases such as code-switching."
     }
   ],
   "awards": [
     {
-      "title": "Duan Yongping Outstanding Resesearch Award",
-      "date": "2024"
+      "date": "2025",
+      "title": "Best Paper Finalist",
+      "awarder": "APSIPA ASC",
+      "summary": "Noro"
     },
     {
-      "title": "CUHK(SZ) The Bowen Scholarship",
-      "date": "2019 ~ 2023"
+      "date": "2025",
+      "title": "Honourable Mention",
+      "awarder": "Nanyang Speech Technology Forum",
+      "summary": "TaDiCodec"
     },
     {
-      "title": "First prize of Guangdong Province for the Mathematics competition of Chinese College Student",
-      "date": "2023"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Advancing Zero-shot Text-to-Speech Intelligibility across Diverse Domains via Preference Alignment",
-      "publisher": "ACL 2025",
-      "releaseDate": "2025",
-      "url": "https://arxiv.org/abs/2505.04113",
-      "summary": "We propose the INTP dataset and extend preference alignment to enhance the intelligibility and overall quality of TTS systems in challenging scenarios."
+      "date": "2024",
+      "title": "Duan Yongping Research Scholarship",
+      "awarder": "CUHK-Shenzhen"
     },
     {
-      "name": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
-      "publisher": "ICLR 2025",
-      "releaseDate": "2025",
-      "url": "https://arxiv.org/abs/2409.00750",
-      "summary": "A fully non-autoregressive large-scale zero-shot TTS model eliminates the need for phone-level duration prediction."
-    },
-    {
-      "name": "Naturalspeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models",
-      "publisher": "ICML 2024 Oral",
-      "releaseDate": "2024",
-      "url": "https://arxiv.org/abs/2403.03100",
-      "summary": "A large-scale zero-shot TTS model achieves on-par quality with human recordings."
-    },
-    {
-      "name": "SD-Eval: A Benchmark Dataset for Spoken Dialogue Understanding Beyond Words",
-      "publisher": "NeurIPS 2024",
-      "releaseDate": "2024",
-      "url": "https://arxiv.org/abs/2406.13340",
-      "summary": "We propose a benchmark dataset to evaluate spoken dialogue understanding and generation."
-    },
-    {
-      "name": "AUDIT: Audio Editing by following Instructions with Latent Diffusion Models",
-      "publisher": "NeurIPS 2023",
-      "releaseDate": "2023",
-      "url": "https://arxiv.org/abs/2304.00830",
-      "summary": "The first audio editing model that can follow natural language instructions."
-    },
-    {
-      "name": "Amphion: an Open-Source Audio, Music, and Speech Generation Toolkit",
-      "publisher": "IEEE SLT 2024",
-      "releaseDate": "2024",
-      "url": "https://arxiv.org/abs/2312.09911",
-      "summary": "We develop a unified toolkit for audio, music, and speech generation."
-    },
-    {
-      "name": "Emilia: An Extensive, Multilingual, and Diverse Speech Dataset for Large-Scale Speech Generation",
-      "publisher": "IEEE SLT 2024",
-      "releaseDate": "2024",
-      "url": "https://arxiv.org/abs/2407.05361",
-      "summary": "We collect a 10w hours in-the-wild speech dataset for speech generation."
-    }
-  ],
-  "skills": [
-    {
-      "name": "Computer Science & AI",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Python",
-        "PyTorch",
-        "Deep Learning",
-        "Generative Models"
-      ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "Chinese",
-      "fluency": "Native speaker",
-      "icon": ""
-    },
-    {
-      "language": "English",
-      "fluency": "",
-      "icon": ""
-    }
-  ],
-  "interests": [
-    {
-      "name": "Deep Learning",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Generative Models",
-        "Speech Synthesis",
-        "Speech Language Models",
-        "Reinforcement Learning"
-      ]
+      "date": "2019–2023",
+      "title": "Bowen Scholarship",
+      "awarder": "CUHK-Shenzhen"
     }
   ]
 }

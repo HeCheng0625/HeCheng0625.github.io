@@ -1,64 +1,12 @@
 ---
-layout: page
-permalink: /services/
-title: services
-description:
+layout: profile
+title: service
 nav: true
-nav_order: 8
+nav_order: 6
+permalink: /services/
 ---
 
-
-<!-- ## Reviewer
-
-- Conference: ICML, ICLR, NeurIPS
-
-- Journal: IEEE Transactions on Audio, Speech and Language Processing (TASLP)
-
-## Teaching Assistant
-
-- Spring 2025: DDA4300 - Optimization in Data Science and Machine Learning, CUHK(SZ)
-
-- Fall 2024: CSC1001 - Introduction to Computer Science: Programming Methodology, CUHK(SZ)
-
-## Volunteer
-
-- IEEE Spoken Language Technology Workshop 2024 -->
-
-<div class="card mt-3">
-  <div class="card-body">
-    <h3 class="card-title">Reviewer</h3>
-    <div class="card-text">
-      <ul>
-        <li>Conference: ICML, ICLR, NeurIPS, COLM</li>
-      </ul>
-      <ul>
-        <li>Journal: IEEE Transactions on Audio, Speech and Language Processing (TASLP)</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<div class="card mt-3">
-  <div class="card-body">
-    <h3 class="card-title">Teaching Assistant</h3>
-    <div class="card-text">
-      <ul>
-        <li>Spring 2025: DDA4300 - Optimization in Data Science and Machine Learning</li>
-      </ul>
-      <ul>
-        <li>Fall 2024: CSC1001 - Introduction to Computer Science: Programming Methodology</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<div class="card mt-3">
-  <div class="card-body">
-    <h3 class="card-title">Volunteer Experience</h3>
-    <div class="card-text">
-      <ul>
-        <li>IEEE Spoken Language Technology Workshop 2024</li>
-      </ul>
-    </div>
-  </div>
-</div>
+<h1>Academic service</h1>
+<div class="dated"><h3>Reviewing</h3><div><p>ICLR, ICML, NeurIPS and COLM</p><p><i>IEEE Transactions on Audio, Speech and Language Processing</i></p></div></div>
+<div class="dated"><h3>Teaching</h3><div><p>Teaching assistant at CUHK-Shenzhen</p><p>DDA4300 · Optimization in Data Science and Machine Learning (Spring 2025)</p><p>CSC1001 · Introduction to Computer Science (Fall 2024)</p></div></div>
+<div class="dated"><h3>Volunteering</h3><div>IEEE Spoken Language Technology Workshop 2024</div></div>

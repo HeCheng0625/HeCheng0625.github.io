@@ -1,0 +1,19 @@
+---
+layout: profile
+---
+{% case page.collection %}
+  {% when 'news' %}
+    <h1>News</h1>
+    <div class="dated"><time>{{ page.date | date: '%b %Y' }}</time><div>{{ content }}</div></div>
+    <a href="{{ '/news/' | relative_url }}">News archive →</a>
+  {% when 'invited_talks' %}
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.venue }} · {{ page.location }} · {{ page.date_range }}</p>
+    {% if page.video %}<p><a href="{{ page.video }}">Video</a></p>{% endif %}
+    {% if page.slides %}<p><a href="{{ page.slides }}">Slides</a></p>{% endif %}
+    <a href="{{ '/invited_talks/' | relative_url }}">All talks →</a>
+  {% when 'internship' %}
+    <h1>{{ page.company }}</h1>
+    <p>{{ page.position }} · {{ page.date_range }}</p>
+    <a href="{{ '/internship/' | relative_url }}">All internships →</a>
+{% endcase %}

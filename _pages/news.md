@@ -1,7 +1,8 @@
 ---
-layout: page
-title: news
+layout: profile
+title: News
 permalink: /news/
 ---
 
-{% include news.liquid %}
+<h1>News</h1>
+{% include updates.liquid %}

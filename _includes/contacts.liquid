@@ -1,0 +1,8 @@
+{% assign person = site.data.resume.basics %}
+<p class="contacts">
+  <a href="mailto:{{ person.email }}">{{ person.email }}</a>
+  {% for item in person.profiles %}
+    <span>/</span> <a href="{{ item.url }}">{{ item.network }}</a>
+  {% endfor %}
+  <span>/</span> <a href="{{ '/assets/pdf/Yuancheng_Wang_Resume.pdf' | relative_url }}">CV</a>
+</p>
